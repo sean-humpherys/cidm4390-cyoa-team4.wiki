@@ -5,8 +5,8 @@
 * Create function for damage calculation suggested by christian
 * Create player occupation class suggested by christian
 
-4 PBI Titles Jacob Colombo
-1. PBI #1: Feature: Add a function to display the character info
-2. PBI #2: Feature: Create a dragon object
-3. PBI #3: Feature: Add an weapon object
-4. PBI #4: Feature: Add an attack function.
+4 Titles Jacob Colombo
+1. #1: Feature: Add a function to display the character info
+2. #2: Feature: Add a function to roll for character stats
+3. #3: Feature: Add an weapon object
+4. #4: Feature: Add an attack function.
