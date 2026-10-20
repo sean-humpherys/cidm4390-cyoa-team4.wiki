@@ -6,7 +6,7 @@
 * Create player occupation class suggested by christian
 
 4 Titles Jacob Colombo
-1. #1: Feature: Add a function to display the character info
-2. #2: Feature: Add a function to roll for character stats
-3. #3: Feature: Add an weapon object
-4. #4: Feature: Add an attack function.
+| #1: Feature: Add a function to display the character info | 5 |
+| #2: Feature: Add a function to roll for character stats | 8 |
+| #3: Feature: Add an weapon object | 3 |
+| #4: Feature: Add an attack function. | 8 |
