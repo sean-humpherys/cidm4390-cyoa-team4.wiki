@@ -7,7 +7,7 @@
 
 
 
-This week
+Last week:
 * Die - Matt
 * Player - Gavin 
 * Weapon - Jacob 
