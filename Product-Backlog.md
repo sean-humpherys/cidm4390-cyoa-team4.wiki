@@ -6,7 +6,6 @@
 | 8 | Add the Die class | 1 | Matt | Week 1 |
 | 10 | Add the enumerators (Race, Occupation, Languages) | 5 | Matt | Week 1 |
 | 11 | KA: Learn about the enums | 1 | All | Week 1 |
-
 | 12 | Add Combat class | | | 2|
 | 13 | Add dragon class | | | 2|
 | 14 | Add game class | | |2 |
