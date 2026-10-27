@@ -19,3 +19,10 @@ This week
 * messages - Christian
 * KA - All
 * Enumerators - Matt
+
+# Submissions Sprint 2
+Christian:
+*populate messages class
+*create start game activity
+*create end game activity
+*create dragon class
