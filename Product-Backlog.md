@@ -1,4 +1,3 @@
-
 | PBI# | PBI Title | ESP | Assignee | Which Sprint Week? |
 |------|-----------|-----|----------|--------------------|
 | 3 | Add the Player class | 8 | Gavin | Week 1 |
@@ -7,3 +6,8 @@
 | 8 | Add the Die class | 1 | Matt | Week 1 |
 | 10 | Add the enumerators (Race, Occupation, Languages) | 5 | Matt | Week 1 |
 | 11 | KA: Learn about the enums | 1 | All | Week 1 |
+| 12 | | | | 2|
+| 13 | | | | 2|
+| 14 | | | |2 |
+| 15 | | | |2 |
+| 16 | | | | 2|
