@@ -24,7 +24,7 @@ attack
 
 
 
-This week
+This week 1 
 * Die - Matt
 * Player - Gavin 
 * Weapon - Jacob 
@@ -38,3 +38,14 @@ Christian:
 *create start game activity
 *create end game activity
 *create dragon class
+
+
+Classes
+dragon
+game
+combat
+
+Activities
+Start Game - End game
+Create Player
+attack
