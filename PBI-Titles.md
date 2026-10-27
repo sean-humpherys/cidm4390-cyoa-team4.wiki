@@ -40,12 +40,12 @@ Christian:
 *create dragon class
 
 
-Classes
-dragon
-game
-combat
+* Classes
+* dragon
+* game
+* combat
 
-Activities
-Start Game - End game
-Create Player
-attack
+* Activities
+* Start Game - End game
+* Create Player
+* attack
