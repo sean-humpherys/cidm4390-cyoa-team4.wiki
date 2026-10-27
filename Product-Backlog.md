@@ -6,11 +6,11 @@
 | 8 | Add the Die class | 1 | Matt | Week 1 |
 | 10 | Add the enumerators (Race, Occupation, Languages) | 5 | Matt | Week 1 |
 | 11 | KA: Learn about the enums | 1 | All | Week 1 |
-| 12 | Add Combat class |2nd | Jacob | 3|
-| 13 | Add dragon class |2nd | Gavin| 3|
-| 14 | Add game class |3nd | Matt| 5 |
-| 14 | Tech Debt - Rename file to pascal case |1st | Everyone|1 |
-| 14 | Bug - Die class not matching the class diagram |1st | matt |1 |
-| 14 | Bug - Make sure classes match diagrams |1st | Everyone|1 |
-| 14 | Add text for messages |2nd | Christian|2 |
-| 14 | Add ascii art for weapons |2nd | Jacob|2 |
+| 12 | Add Combat class |2nd 3 | Jacob |Week 2|
+| 13 | Add dragon class |2nd 3| Gavin| Week3|
+| 14 | Add game class |3nd 5| Matt| Week 2 |
+| 15 | Tech Debt - Rename file to pascal case |1st 1| Everyone|Week 2|
+| 16 | Bug - Die class not matching the class diagram |1st 1| matt |Week 2|
+| 17 | Bug - Make sure classes match diagrams |1st 1| Everyone|Week 2|
+| 18 | Add text for messages |2nd 2| Christian|Week 2|
+| 19 | Add ascii art for weapons |2nd 2| Jacob|Week 2|
