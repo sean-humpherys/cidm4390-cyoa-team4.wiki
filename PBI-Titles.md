@@ -49,3 +49,10 @@ Christian:
 * Start Game - End game
 * Create Player
 * attack
+
+
+Fix Game.cs
+Add asciiArt
+removing namespace and using
+Convert Player MissedMeTaunt and WasHitTaunt - needs language and randomness.
+Convert Dragon MissedMeTaunt and WasHitTaunt - needs language feature
