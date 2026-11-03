@@ -56,3 +56,14 @@ Add asciiArt
 removing namespace and using
 Convert Player MissedMeTaunt and WasHitTaunt - needs language and randomness.
 Convert Dragon MissedMeTaunt and WasHitTaunt - needs language feature
+
+
+Where to put the ascii art for weapons? In the language dictionary files, then assigned an argument when you instantiate the Weapon's class, which stores the ascii into the weapon.asciiart property. - Jacob 
+Fix all the menus in Game.cs. - Matt
+Remove namespace where appropriate - Jacob 
+Player.MissedMeTaught() and Player.WasHitTaunt() are not working as planned. Needs language and needs randomness. - Gavin
+Dragon.MissedMeTaunt() and Dragon.WasHitTaunt() have randomness but need language feature.- Christian 
+PascalCase
+Thurough testing, including testing languages.
+
+48 hours
